@@ -2,6 +2,8 @@
 
 | 日期 | 论文 | 可复现材料 |
 | --- | --- | --- |
+| 2026-12-01 | [菜谱分批加载的菜名顺序与筛选重置边界](2026-12-01/list-pagination.md)<br>Ordered title coverage and filter resets in incremental recipe lists | [列表实验 / List study](../bench/2026-12-01/list-pagination.py) · [结果 / Results](../bench/2026-12-01/list-pagination-results.json) |
+| 2026-12-01 | [库存旧编辑窗口的跨页面冲突校验边界](2026-12-01/stock-editor-conflicts.md)<br>Cross-tab conflict checks and representation boundaries in the pantry editor | [库存编辑实验 / Stock editor study](../bench/2026-12-01/stock-editor-conflicts.py) · [结果 / Results](../bench/2026-12-01/stock-editor-conflicts-results.json) |
 | 2026-11-28 | [完整菜名回查与同名记录的排序边界](2026-11-28/title-retrieval.md)<br>Full-title retrieval and ranking boundaries between same-title recipe records | [菜名回查 / Title retrieval study](../bench/2026-11-28/title-retrieval.mjs) · [结果 / Results](../bench/2026-11-28/title-retrieval-results.json) |
 | 2026-11-28 | [用餐人数变化后，少量缺料调整如何失效与重建](2026-11-28/servings-adjustments.md)<br>Invalidating and rebuilding shortage adjustments after serving-count changes | [人数与调整 / Serving adjustment study](../bench/2026-11-28/servings-adjustments.py) · [结果 / Results](../bench/2026-11-28/servings-adjustments-results.json) |
 | 2026-11-22 | [“优先用掉”对检索排序与配餐的不同影响](2026-11-22/priority-ranking.md)<br>How use-first flags affect search ranking and meal suggestions | [优先标记实验 / Priority study](../bench/2026-11-22/priority-ranking.mjs) · [结果 / Results](../bench/2026-11-22/priority-ranking-results.json) |

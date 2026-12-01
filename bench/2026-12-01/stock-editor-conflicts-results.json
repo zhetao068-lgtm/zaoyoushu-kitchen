@@ -1,0 +1,5656 @@
+{
+  "dateBeijing": "2026-12-01",
+  "environment": {
+    "python": "3.11.3",
+    "playwright": "1.62.0",
+    "system": "Windows",
+    "release": "10",
+    "machine": "AMD64",
+    "browser": "158.0.4370.45",
+    "browserPlugin": "Browser plugin not available; regular Playwright used"
+  },
+  "channel": "msedge",
+  "artifact": {
+    "bytes": 2263560,
+    "sha256": "f428a0c2d2f8de7af2f3ac7435635af5c054d77110c5c6dd49300cdc1b2839d4"
+  },
+  "study": "stock-editor-conflicts",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "cases": [
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "unchanged",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 240,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "other-food",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 700,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 240,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 700,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "quantity",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "240",
+      "retry": {
+        "reopenedQuantity": 210,
+        "savedQuantity": 240,
+        "accepted": true
+      },
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 210,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 240,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "priority",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "240",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": true,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": true,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "estimated",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "240",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": true
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": true
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "property-order",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "240",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "estimated": false,
+                "priority": false,
+                "quantity": 200
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "estimated": false,
+                "priority": false,
+                "quantity": 200
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "omitted-false-flags",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "240",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "change-and-restore",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 240,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "delete",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "240",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "servings",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 3,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 3,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 240,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "tomato",
+      "unit": "克",
+      "scenario": "mode",
+      "initialQuantity": 200,
+      "proposedQuantity": 240,
+      "outcome": "auto-closed-on-mode-change",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "demo",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "demo",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "tomato": {
+                "quantity": 200,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "unchanged",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 8,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "other-food",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 700,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 8,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 700,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "quantity",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "8",
+      "retry": {
+        "reopenedQuantity": 16,
+        "savedQuantity": 8,
+        "accepted": true
+      },
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 16,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 8,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "priority",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "8",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": true,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": true,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "estimated",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "8",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": true
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": true
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "property-order",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "8",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "estimated": false,
+                "priority": false,
+                "quantity": 6
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "estimated": false,
+                "priority": false,
+                "quantity": 6
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "omitted-false-flags",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "8",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "change-and-restore",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 8,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "delete",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "8",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "servings",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 3,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 3,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 8,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "egg",
+      "unit": "个",
+      "scenario": "mode",
+      "initialQuantity": 6,
+      "proposedQuantity": 8,
+      "outcome": "auto-closed-on-mode-change",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "demo",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "demo",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "egg": {
+                "quantity": 6,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "unchanged",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 360,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "other-food",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 700,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 360,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 700,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "quantity",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "360",
+      "retry": {
+        "reopenedQuantity": 310,
+        "savedQuantity": 360,
+        "accepted": true
+      },
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 310,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 360,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "priority",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "360",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": true,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": true,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "estimated",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "360",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": true
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": true
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "property-order",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "360",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "estimated": false,
+                "priority": false,
+                "quantity": 300
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "estimated": false,
+                "priority": false,
+                "quantity": 300
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "omitted-false-flags",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "360",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "change-and-restore",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 360,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "delete",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "rejected-record-changed",
+      "errorText": "这项库存已变化，请关闭后重新打开。",
+      "oldInputRetained": "360",
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "servings",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "accepted",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 3,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 3,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 360,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    },
+    {
+      "food": "firm-tofu",
+      "unit": "克",
+      "scenario": "mode",
+      "initialQuantity": 300,
+      "proposedQuantity": 360,
+      "outcome": "auto-closed-on-mode-change",
+      "errorText": "",
+      "oldInputRetained": null,
+      "retry": null,
+      "before": {
+        "mode": "home",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "peerBeforeSave": {
+        "mode": "demo",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "final": {
+        "mode": "demo",
+        "notes": [],
+        "books": {
+          "demo": {
+            "servings": 2,
+            "plan": [
+              "tomato-eggs",
+              "tomato-egg-soup"
+            ],
+            "stock": {
+              "tomato": {
+                "quantity": 350,
+                "priority": true
+              },
+              "egg": {
+                "quantity": 6
+              },
+              "firm-tofu": {
+                "quantity": 300
+              },
+              "scallion": {
+                "quantity": 30
+              },
+              "cucumber": {
+                "quantity": 190
+              },
+              "rice": {
+                "quantity": 500
+              },
+              "garlic": {
+                "quantity": 20
+              }
+            }
+          },
+          "home": {
+            "servings": 2,
+            "plan": [],
+            "stock": {
+              "firm-tofu": {
+                "quantity": 300,
+                "priority": false,
+                "estimated": false
+              },
+              "rice": {
+                "quantity": 500,
+                "priority": false,
+                "estimated": false
+              }
+            }
+          }
+        }
+      },
+      "bothTabsAndReloadMatched": true
+    }
+  ],
+  "caseCount": 33,
+  "outcomes": {
+    "accepted": 12,
+    "rejected-record-changed": 18,
+    "auto-closed-on-mode-change": 3
+  },
+  "successfulReopenRetries": 3,
+  "health": {
+    "pageErrors": [],
+    "consoleIssues": [],
+    "httpRequests": []
+  },
+  "limitation": "Two-tab sequential schedules, available storage and installed browser; not arbitrary concurrency or physical-phone coverage."
+}
