@@ -2,6 +2,8 @@
 
 | 日期 | 论文 | 可复现材料 |
 | --- | --- | --- |
+| 2026-12-04 | [未记录与填零库存的缺料语义及排序一致性](2026-12-04/unknown-zero.md)<br>Shortage semantics and ranking consistency for absent and zero pantry records | [库存状态实验 / Stock-state study](../bench/2026-12-04/unknown-zero.mjs) · [结果 / Results](../bench/2026-12-04/unknown-zero-results.json) |
+| 2026-12-04 | [离线 HTML 内嵌 CSP 的运行时阻断与文件信任边界](2026-12-04/csp-file-boundary.md)<br>Runtime enforcement and file-trust boundaries of inline CSP in offline HTML | [策略实验 / CSP study](../bench/2026-12-04/csp-file-boundary.py) · [结果 / Results](../bench/2026-12-04/csp-file-boundary-results.json) |
 | 2026-12-01 | [菜谱分批加载的菜名顺序与筛选重置边界](2026-12-01/list-pagination.md)<br>Ordered title coverage and filter resets in incremental recipe lists | [列表实验 / List study](../bench/2026-12-01/list-pagination.py) · [结果 / Results](../bench/2026-12-01/list-pagination-results.json) |
 | 2026-12-01 | [库存旧编辑窗口的跨页面冲突校验边界](2026-12-01/stock-editor-conflicts.md)<br>Cross-tab conflict checks and representation boundaries in the pantry editor | [库存编辑实验 / Stock editor study](../bench/2026-12-01/stock-editor-conflicts.py) · [结果 / Results](../bench/2026-12-01/stock-editor-conflicts-results.json) |
 | 2026-11-28 | [完整菜名回查与同名记录的排序边界](2026-11-28/title-retrieval.md)<br>Full-title retrieval and ranking boundaries between same-title recipe records | [菜名回查 / Title retrieval study](../bench/2026-11-28/title-retrieval.mjs) · [结果 / Results](../bench/2026-11-28/title-retrieval-results.json) |

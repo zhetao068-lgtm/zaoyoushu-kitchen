@@ -1,0 +1,536 @@
+{
+  "dateBeijing": "2026-12-04",
+  "study": "local-file-csp-boundaries",
+  "environment": {
+    "python": "3.11.3",
+    "playwright": "1.62.0",
+    "system": "Windows",
+    "release": "10",
+    "machine": "AMD64",
+    "browser": "158.0.4370.45",
+    "channel": "msedge",
+    "browserPlugin": "Browser plugin not available; regular Playwright used"
+  },
+  "artifact": {
+    "bytes": 2263560,
+    "sha256": "f428a0c2d2f8de7af2f3ac7435635af5c054d77110c5c6dd49300cdc1b2839d4"
+  },
+  "originalInlineScriptCount": 12,
+  "originalInlineStyleCount": 1,
+  "caseCount": 20,
+  "cases": [
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fixture": "baseline",
+      "fixtureSha256": "f428a0c2d2f8de7af2f3ac7435635af5c054d77110c5c6dd49300cdc1b2839d4",
+      "fixtureBytes": 2263560,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fixture": "unlisted-script",
+      "fixtureSha256": "1d5500243ca2b66ce861af4b90c27eb4b1e3022b60bb317fb0f1a5e1925c753e",
+      "fixtureBytes": 2263644,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": [
+          {
+            "effectiveDirective": "script-src-elem",
+            "blockedURI": "inline",
+            "disposition": "enforce",
+            "lineNumber": 4888
+          }
+        ]
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [
+        "Executing inline script violates the following Content Security Policy directive 'script-src 'sha256-vJtoO0AhXdEwNagwXpfWpoesVYC6kRubCguk5ovuIkM=' 'sha256-VkKgS"
+      ],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fixture": "script-and-allowlist-rewritten",
+      "fixtureSha256": "a4c55cf04cdc00957760892132c21ea180f1797b9ae12caa64eccc9ccae0d659",
+      "fixtureBytes": 2263698,
+      "observed": {
+        "probe": 1,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fixture": "whitespace-with-original-hash",
+      "fixtureSha256": "b4e8c01c2669f005383ebc626fd79be49844f759784f4ab8d76e3e89c9ee1816",
+      "fixtureBytes": 2263561,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "",
+        "catalog": false,
+        "model": false,
+        "rows": 0,
+        "violations": [
+          {
+            "effectiveDirective": "script-src-elem",
+            "blockedURI": "inline",
+            "disposition": "enforce",
+            "lineNumber": 996
+          }
+        ]
+      },
+      "searchInteractionPassed": false,
+      "pageErrors": [
+        "MealCatalog is not defined",
+        "Cookbook is not defined",
+        "MealCatalog is not defined",
+        "MealCatalog is not defined",
+        "id is not defined",
+        "id is not defined"
+      ],
+      "consoleIssues": [
+        "Executing inline script violates the following Content Security Policy directive 'script-src 'sha256-vJtoO0AhXdEwNagwXpfWpoesVYC6kRubCguk5ovuIkM=' 'sha256-VkKgS"
+      ],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fixture": "whitespace-with-updated-hash",
+      "fixtureSha256": "91bfe8ea8d603486265de11c353ed7295ccc5258d22d80d77e29e0ee5a6ffde3",
+      "fixtureBytes": 2263561,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fixture": "unlisted-style",
+      "fixtureSha256": "b01b470ea03719fe5761a0130f6e4b2f5510b60020daff5476b3d25765235a1b",
+      "fixtureBytes": 2263615,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": [
+          {
+            "effectiveDirective": "style-src-elem",
+            "blockedURI": "inline",
+            "disposition": "enforce",
+            "lineNumber": 696
+          }
+        ]
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [
+        "Applying inline style violates the following Content Security Policy directive 'style-src 'sha256-ow9PMfRk97CcA9w7t/LTEY4ibITwS8nI4l2CwYYf3wY=''. Either the 'un"
+      ],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fixture": "style-and-allowlist-rewritten",
+      "fixtureSha256": "e256cbf6b9a43ede91ac84e87b2ea5c1e1712bed57cdc2d247c300eb1b3e2efd",
+      "fixtureBytes": 2263669,
+      "observed": {
+        "probe": 0,
+        "style": "applied",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fixture": "plain-body-text",
+      "fixtureSha256": "cefd6076cb19164def2ea3cac801beebe4f7f1b5613894cbb6f960473b21c881",
+      "fixtureBytes": 2263608,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "合成页面标记",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fixture": "policy-removed-plus-script",
+      "fixtureSha256": "ab2e30b70e76fc63b6f73aa43b3c68c58dcb81d79eb4046ffcfc24364b85f391",
+      "fixtureBytes": 2262698,
+      "observed": {
+        "probe": 1,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fixture": "script-before-meta-policy",
+      "fixtureSha256": "e05c5978a144734497d41f0d1dbd75578ede2401278cde38f37f595a3fb8bbc3",
+      "fixtureBytes": 2263644,
+      "observed": {
+        "probe": 1,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fixture": "baseline",
+      "fixtureSha256": "f428a0c2d2f8de7af2f3ac7435635af5c054d77110c5c6dd49300cdc1b2839d4",
+      "fixtureBytes": 2263560,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fixture": "unlisted-script",
+      "fixtureSha256": "1d5500243ca2b66ce861af4b90c27eb4b1e3022b60bb317fb0f1a5e1925c753e",
+      "fixtureBytes": 2263644,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": [
+          {
+            "effectiveDirective": "script-src-elem",
+            "blockedURI": "inline",
+            "disposition": "enforce",
+            "lineNumber": 4888
+          }
+        ]
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [
+        "Executing inline script violates the following Content Security Policy directive 'script-src 'sha256-vJtoO0AhXdEwNagwXpfWpoesVYC6kRubCguk5ovuIkM=' 'sha256-VkKgS"
+      ],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fixture": "script-and-allowlist-rewritten",
+      "fixtureSha256": "a4c55cf04cdc00957760892132c21ea180f1797b9ae12caa64eccc9ccae0d659",
+      "fixtureBytes": 2263698,
+      "observed": {
+        "probe": 1,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fixture": "whitespace-with-original-hash",
+      "fixtureSha256": "b4e8c01c2669f005383ebc626fd79be49844f759784f4ab8d76e3e89c9ee1816",
+      "fixtureBytes": 2263561,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "",
+        "catalog": false,
+        "model": false,
+        "rows": 0,
+        "violations": [
+          {
+            "effectiveDirective": "script-src-elem",
+            "blockedURI": "inline",
+            "disposition": "enforce",
+            "lineNumber": 996
+          }
+        ]
+      },
+      "searchInteractionPassed": false,
+      "pageErrors": [
+        "MealCatalog is not defined",
+        "Cookbook is not defined",
+        "MealCatalog is not defined",
+        "MealCatalog is not defined",
+        "id is not defined",
+        "id is not defined"
+      ],
+      "consoleIssues": [
+        "Executing inline script violates the following Content Security Policy directive 'script-src 'sha256-vJtoO0AhXdEwNagwXpfWpoesVYC6kRubCguk5ovuIkM=' 'sha256-VkKgS"
+      ],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fixture": "whitespace-with-updated-hash",
+      "fixtureSha256": "91bfe8ea8d603486265de11c353ed7295ccc5258d22d80d77e29e0ee5a6ffde3",
+      "fixtureBytes": 2263561,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fixture": "unlisted-style",
+      "fixtureSha256": "b01b470ea03719fe5761a0130f6e4b2f5510b60020daff5476b3d25765235a1b",
+      "fixtureBytes": 2263615,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": [
+          {
+            "effectiveDirective": "style-src-elem",
+            "blockedURI": "inline",
+            "disposition": "enforce",
+            "lineNumber": 696
+          }
+        ]
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [
+        "Applying inline style violates the following Content Security Policy directive 'style-src 'sha256-ow9PMfRk97CcA9w7t/LTEY4ibITwS8nI4l2CwYYf3wY=''. Either the 'un"
+      ],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fixture": "style-and-allowlist-rewritten",
+      "fixtureSha256": "e256cbf6b9a43ede91ac84e87b2ea5c1e1712bed57cdc2d247c300eb1b3e2efd",
+      "fixtureBytes": 2263669,
+      "observed": {
+        "probe": 0,
+        "style": "applied",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fixture": "plain-body-text",
+      "fixtureSha256": "cefd6076cb19164def2ea3cac801beebe4f7f1b5613894cbb6f960473b21c881",
+      "fixtureBytes": 2263608,
+      "observed": {
+        "probe": 0,
+        "style": "",
+        "body": "合成页面标记",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fixture": "policy-removed-plus-script",
+      "fixtureSha256": "ab2e30b70e76fc63b6f73aa43b3c68c58dcb81d79eb4046ffcfc24364b85f391",
+      "fixtureBytes": 2262698,
+      "observed": {
+        "probe": 1,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fixture": "script-before-meta-policy",
+      "fixtureSha256": "e05c5978a144734497d41f0d1dbd75578ede2401278cde38f37f595a3fb8bbc3",
+      "fixtureBytes": 2263644,
+      "observed": {
+        "probe": 1,
+        "style": "",
+        "body": "",
+        "catalog": true,
+        "model": true,
+        "rows": 12,
+        "violations": []
+      },
+      "searchInteractionPassed": true,
+      "pageErrors": [],
+      "consoleIssues": [],
+      "httpRequestCount": 0
+    }
+  ],
+  "scope": "Benign probes and synthetic text in temporary file copies. Original release and policy unchanged.",
+  "limitations": [
+    "One browser engine, file URLs and two emulated viewports only.",
+    "No signature, HTTPS response-header policy, phishing, exfiltration, or bypass-resistance claims."
+  ]
+}
