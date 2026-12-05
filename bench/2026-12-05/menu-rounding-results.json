@@ -1,0 +1,441 @@
+{
+  "dateBeijing": "2026-12-05",
+  "study": "per-recipe versus pooled rounding for two-dish shopping",
+  "artifact": {
+    "bytes": 2263560,
+    "sha256": "f428a0c2d2f8de7af2f3ac7435635af5c054d77110c5c6dd49300cdc1b2839d4"
+  },
+  "environment": {
+    "node": "v24.22.3",
+    "platform": "win32",
+    "architecture": "x64",
+    "unicode": "17.0",
+    "icu": "78.3"
+  },
+  "recipeCount": 187,
+  "distinctUnorderedMenuPairs": 17391,
+  "fixture": "All distinct unordered recipe pairs, 1 through 8 servings, no saved adjustments. Synthetic stock exactly matches ceil of the pooled scaled quantity for each food.",
+  "units": {
+    "克": "gram",
+    "个": "piece"
+  },
+  "totals": {
+    "menuPairs": 139128,
+    "menuPairsWithSharedIngredient": 57448,
+    "comparedShoppingItems": 797176,
+    "sharedIngredientItems": 67352,
+    "affectedMenus": 1120,
+    "affectedMenusByUnit": {
+      "克": 580,
+      "个": 544
+    },
+    "extraUnitsByUnit": {
+      "克": 584,
+      "个": 544
+    },
+    "adjustedItemCountHistogram": {
+      "0": 138008,
+      "1": 1112,
+      "2": 8
+    },
+    "pooledStockFinishAccepted": 138008,
+    "pooledStockFinishRejected": 1120,
+    "exactAppStockFinishAcceptedAfterTopUp": 1120
+  },
+  "byServing": [
+    {
+      "servings": 1,
+      "menuPairs": 17391,
+      "menuPairsWithSharedIngredient": 7181,
+      "comparedShoppingItems": 99647,
+      "sharedIngredientItems": 8419,
+      "affectedMenus": 280,
+      "affectedMenusByUnit": {
+        "克": 145,
+        "个": 136
+      },
+      "extraUnitsByUnit": {
+        "克": 146,
+        "个": 136
+      },
+      "adjustedItemCountHistogram": {
+        "0": 17111,
+        "1": 278,
+        "2": 2
+      },
+      "pooledStockFinishAccepted": 17111,
+      "pooledStockFinishRejected": 280,
+      "exactAppStockFinishAcceptedAfterTopUp": 280
+    },
+    {
+      "servings": 2,
+      "menuPairs": 17391,
+      "menuPairsWithSharedIngredient": 7181,
+      "comparedShoppingItems": 99647,
+      "sharedIngredientItems": 8419,
+      "affectedMenus": 0,
+      "affectedMenusByUnit": {
+        "克": 0,
+        "个": 0
+      },
+      "extraUnitsByUnit": {
+        "克": 0,
+        "个": 0
+      },
+      "adjustedItemCountHistogram": {
+        "0": 17391
+      },
+      "pooledStockFinishAccepted": 17391,
+      "pooledStockFinishRejected": 0,
+      "exactAppStockFinishAcceptedAfterTopUp": 0
+    },
+    {
+      "servings": 3,
+      "menuPairs": 17391,
+      "menuPairsWithSharedIngredient": 7181,
+      "comparedShoppingItems": 99647,
+      "sharedIngredientItems": 8419,
+      "affectedMenus": 280,
+      "affectedMenusByUnit": {
+        "克": 145,
+        "个": 136
+      },
+      "extraUnitsByUnit": {
+        "克": 146,
+        "个": 136
+      },
+      "adjustedItemCountHistogram": {
+        "0": 17111,
+        "1": 278,
+        "2": 2
+      },
+      "pooledStockFinishAccepted": 17111,
+      "pooledStockFinishRejected": 280,
+      "exactAppStockFinishAcceptedAfterTopUp": 280
+    },
+    {
+      "servings": 4,
+      "menuPairs": 17391,
+      "menuPairsWithSharedIngredient": 7181,
+      "comparedShoppingItems": 99647,
+      "sharedIngredientItems": 8419,
+      "affectedMenus": 0,
+      "affectedMenusByUnit": {
+        "克": 0,
+        "个": 0
+      },
+      "extraUnitsByUnit": {
+        "克": 0,
+        "个": 0
+      },
+      "adjustedItemCountHistogram": {
+        "0": 17391
+      },
+      "pooledStockFinishAccepted": 17391,
+      "pooledStockFinishRejected": 0,
+      "exactAppStockFinishAcceptedAfterTopUp": 0
+    },
+    {
+      "servings": 5,
+      "menuPairs": 17391,
+      "menuPairsWithSharedIngredient": 7181,
+      "comparedShoppingItems": 99647,
+      "sharedIngredientItems": 8419,
+      "affectedMenus": 280,
+      "affectedMenusByUnit": {
+        "克": 145,
+        "个": 136
+      },
+      "extraUnitsByUnit": {
+        "克": 146,
+        "个": 136
+      },
+      "adjustedItemCountHistogram": {
+        "0": 17111,
+        "1": 278,
+        "2": 2
+      },
+      "pooledStockFinishAccepted": 17111,
+      "pooledStockFinishRejected": 280,
+      "exactAppStockFinishAcceptedAfterTopUp": 280
+    },
+    {
+      "servings": 6,
+      "menuPairs": 17391,
+      "menuPairsWithSharedIngredient": 7181,
+      "comparedShoppingItems": 99647,
+      "sharedIngredientItems": 8419,
+      "affectedMenus": 0,
+      "affectedMenusByUnit": {
+        "克": 0,
+        "个": 0
+      },
+      "extraUnitsByUnit": {
+        "克": 0,
+        "个": 0
+      },
+      "adjustedItemCountHistogram": {
+        "0": 17391
+      },
+      "pooledStockFinishAccepted": 17391,
+      "pooledStockFinishRejected": 0,
+      "exactAppStockFinishAcceptedAfterTopUp": 0
+    },
+    {
+      "servings": 7,
+      "menuPairs": 17391,
+      "menuPairsWithSharedIngredient": 7181,
+      "comparedShoppingItems": 99647,
+      "sharedIngredientItems": 8419,
+      "affectedMenus": 280,
+      "affectedMenusByUnit": {
+        "克": 145,
+        "个": 136
+      },
+      "extraUnitsByUnit": {
+        "克": 146,
+        "个": 136
+      },
+      "adjustedItemCountHistogram": {
+        "0": 17111,
+        "1": 278,
+        "2": 2
+      },
+      "pooledStockFinishAccepted": 17111,
+      "pooledStockFinishRejected": 280,
+      "exactAppStockFinishAcceptedAfterTopUp": 280
+    },
+    {
+      "servings": 8,
+      "menuPairs": 17391,
+      "menuPairsWithSharedIngredient": 7181,
+      "comparedShoppingItems": 99647,
+      "sharedIngredientItems": 8419,
+      "affectedMenus": 0,
+      "affectedMenusByUnit": {
+        "克": 0,
+        "个": 0
+      },
+      "extraUnitsByUnit": {
+        "克": 0,
+        "个": 0
+      },
+      "adjustedItemCountHistogram": {
+        "0": 17391
+      },
+      "pooledStockFinishAccepted": 17391,
+      "pooledStockFinishRejected": 0,
+      "exactAppStockFinishAcceptedAfterTopUp": 0
+    }
+  ],
+  "byIngredient": [
+    {
+      "id": "egg",
+      "name": "鸡蛋",
+      "unit": "个",
+      "changedItems": 544
+    },
+    {
+      "id": "garlic",
+      "name": "蒜",
+      "unit": "克",
+      "changedItems": 180
+    },
+    {
+      "id": "carrot",
+      "name": "胡萝卜",
+      "unit": "克",
+      "changedItems": 84
+    },
+    {
+      "id": "noodles",
+      "name": "挂面",
+      "unit": "克",
+      "changedItems": 84
+    },
+    {
+      "id": "scallion",
+      "name": "葱",
+      "unit": "克",
+      "changedItems": 84
+    },
+    {
+      "id": "ginger",
+      "name": "姜",
+      "unit": "克",
+      "changedItems": 60
+    },
+    {
+      "id": "flour",
+      "name": "面粉",
+      "unit": "克",
+      "changedItems": 24
+    },
+    {
+      "id": "millet",
+      "name": "小米",
+      "unit": "克",
+      "changedItems": 12
+    },
+    {
+      "id": "onion",
+      "name": "洋葱",
+      "unit": "克",
+      "changedItems": 12
+    },
+    {
+      "id": "shiitake",
+      "name": "鲜香菇",
+      "unit": "克",
+      "changedItems": 12
+    },
+    {
+      "id": "vermicelli",
+      "name": "干粉丝",
+      "unit": "克",
+      "changedItems": 12
+    },
+    {
+      "id": "bokchoy",
+      "name": "小青菜",
+      "unit": "克",
+      "changedItems": 4
+    },
+    {
+      "id": "cooked-rice",
+      "name": "熟米饭",
+      "unit": "克",
+      "changedItems": 4
+    },
+    {
+      "id": "pork",
+      "name": "猪瘦肉",
+      "unit": "克",
+      "changedItems": 4
+    },
+    {
+      "id": "rice",
+      "name": "大米",
+      "unit": "克",
+      "changedItems": 4
+    },
+    {
+      "id": "tofu-skin",
+      "name": "豆腐皮",
+      "unit": "克",
+      "changedItems": 4
+    }
+  ],
+  "examples": {
+    "克": {
+      "servings": 1,
+      "recipes": [
+        {
+          "id": "pan-tofu",
+          "name": "家常煎豆腐"
+        },
+        {
+          "id": "minced-tofu",
+          "name": "肉末豆腐"
+        }
+      ],
+      "changed": [
+        {
+          "food": "scallion",
+          "name": "葱",
+          "unit": "克",
+          "baseAmounts": [
+            15,
+            15
+          ],
+          "perDishRounded": [
+            8,
+            8
+          ],
+          "split": 16,
+          "pooled": 15,
+          "extra": 1
+        }
+      ]
+    },
+    "个": {
+      "servings": 1,
+      "recipes": [
+        {
+          "id": "carrot-eggs",
+          "name": "胡萝卜炒蛋"
+        },
+        {
+          "id": "chive-eggs",
+          "name": "韭菜炒蛋"
+        }
+      ],
+      "changed": [
+        {
+          "food": "egg",
+          "name": "鸡蛋",
+          "unit": "个",
+          "baseAmounts": [
+            3,
+            3
+          ],
+          "perDishRounded": [
+            2,
+            2
+          ],
+          "split": 4,
+          "pooled": 3,
+          "extra": 1
+        }
+      ]
+    },
+    "mostChangedItems": {
+      "servings": 1,
+      "recipes": [
+        {
+          "id": "garlic-eggplant",
+          "name": "蒜香茄子"
+        },
+        {
+          "id": "weekday-zucchini-minced-pork",
+          "name": "西葫芦炒肉末"
+        }
+      ],
+      "changed": [
+        {
+          "food": "garlic",
+          "name": "蒜",
+          "unit": "克",
+          "baseAmounts": [
+            15,
+            7
+          ],
+          "perDishRounded": [
+            8,
+            4
+          ],
+          "split": 12,
+          "pooled": 11,
+          "extra": 1
+        },
+        {
+          "food": "scallion",
+          "name": "葱",
+          "unit": "克",
+          "baseAmounts": [
+            15,
+            9
+          ],
+          "perDishRounded": [
+            8,
+            5
+          ],
+          "split": 13,
+          "pooled": 12,
+          "extra": 1
+        }
+      ]
+    }
+  },
+  "storageWrites": 0
+}

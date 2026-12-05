@@ -2,6 +2,8 @@
 
 | 日期 | 论文 | 可复现材料 |
 | --- | --- | --- |
+| 2026-12-05 | [两道菜合并采购时的份量取整差异](2026-12-05/menu-rounding.md)<br>Per-recipe and pooled rounding in two-dish shopping lists | [份量取整实验 / Rounding study](../bench/2026-12-05/menu-rounding.mjs) · [结果 / Results](../bench/2026-12-05/menu-rounding-results.json) |
+| 2026-12-05 | [菜谱弹窗的键盘焦点进入、切步与返回](2026-12-05/dialog-keyboard.md)<br>Keyboard focus when opening, navigating, and closing recipe dialogs | [键盘焦点实验 / Keyboard focus study](../bench/2026-12-05/dialog-keyboard.py) · [结果 / Results](../bench/2026-12-05/dialog-keyboard-results.json) |
 | 2026-12-04 | [未记录与填零库存的缺料语义及排序一致性](2026-12-04/unknown-zero.md)<br>Shortage semantics and ranking consistency for absent and zero pantry records | [库存状态实验 / Stock-state study](../bench/2026-12-04/unknown-zero.mjs) · [结果 / Results](../bench/2026-12-04/unknown-zero-results.json) |
 | 2026-12-04 | [离线 HTML 内嵌 CSP 的运行时阻断与文件信任边界](2026-12-04/csp-file-boundary.md)<br>Runtime enforcement and file-trust boundaries of inline CSP in offline HTML | [策略实验 / CSP study](../bench/2026-12-04/csp-file-boundary.py) · [结果 / Results](../bench/2026-12-04/csp-file-boundary-results.json) |
 | 2026-12-01 | [菜谱分批加载的菜名顺序与筛选重置边界](2026-12-01/list-pagination.md)<br>Ordered title coverage and filter resets in incremental recipe lists | [列表实验 / List study](../bench/2026-12-01/list-pagination.py) · [结果 / Results](../bench/2026-12-01/list-pagination-results.json) |
