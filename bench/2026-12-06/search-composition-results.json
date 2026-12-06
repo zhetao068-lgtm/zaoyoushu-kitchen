@@ -1,0 +1,2438 @@
+{
+  "dateBeijing": "2026-12-06",
+  "artifact": {
+    "bytes": 2263560,
+    "sha256": "f428a0c2d2f8de7af2f3ac7435635af5c054d77110c5c6dd49300cdc1b2839d4"
+  },
+  "environment": {
+    "python": "3.11.3",
+    "playwright": "1.62.0",
+    "system": "Windows",
+    "release": "10",
+    "machine": "AMD64",
+    "browser": "158.0.4370.61"
+  },
+  "channel": "msedge",
+  "cases": [
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "ordinary",
+      "initialQuery": "番茄",
+      "syntheticDraft": "jidan",
+      "targetQuery": "鸡蛋",
+      "trace": {
+        "start": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "鸡蛋",
+          "status": "找到 243 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄鸡蛋汤",
+            "青菜鸡蛋面",
+            "黄瓜炒鸡蛋",
+            "金针菇炒鸡蛋",
+            "白菜炒鸡蛋",
+            "胡萝卜鸡蛋饼",
+            "山药蒸鸡蛋羹",
+            "南瓜鸡蛋软饼",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "西兰花鸡蛋烩饭",
+            "西红柿鸡蛋挂面"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "end-and-input",
+      "initialQuery": "番茄",
+      "syntheticDraft": "jidan",
+      "targetQuery": "鸡蛋",
+      "trace": {
+        "start": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "jidan",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "鸡蛋",
+          "status": "找到 243 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄鸡蛋汤",
+            "青菜鸡蛋面",
+            "黄瓜炒鸡蛋",
+            "金针菇炒鸡蛋",
+            "白菜炒鸡蛋",
+            "胡萝卜鸡蛋饼",
+            "山药蒸鸡蛋羹",
+            "南瓜鸡蛋软饼",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "西兰花鸡蛋烩饭",
+            "西红柿鸡蛋挂面"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        },
+        "afterSameValueInput": {
+          "field": "鸡蛋",
+          "status": "找到 243 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄鸡蛋汤",
+            "青菜鸡蛋面",
+            "黄瓜炒鸡蛋",
+            "金针菇炒鸡蛋",
+            "白菜炒鸡蛋",
+            "胡萝卜鸡蛋饼",
+            "山药蒸鸡蛋羹",
+            "南瓜鸡蛋软饼",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "西兰花鸡蛋烩饭",
+            "西红柿鸡蛋挂面"
+          ],
+          "listMutations": 2,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "unrelated-key",
+      "initialQuery": "番茄",
+      "syntheticDraft": "jidan",
+      "targetQuery": "鸡蛋",
+      "trace": {
+        "start": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "jidan",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "jidan",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        },
+        "settled": {
+          "field": "鸡蛋",
+          "status": "找到 243 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄鸡蛋汤",
+            "青菜鸡蛋面",
+            "黄瓜炒鸡蛋",
+            "金针菇炒鸡蛋",
+            "白菜炒鸡蛋",
+            "胡萝卜鸡蛋饼",
+            "山药蒸鸡蛋羹",
+            "南瓜鸡蛋软饼",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "西兰花鸡蛋烩饭",
+            "西红柿鸡蛋挂面"
+          ],
+          "listMutations": 1,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "book-key",
+      "initialQuery": "番茄",
+      "syntheticDraft": "jidan",
+      "targetQuery": "鸡蛋",
+      "trace": {
+        "start": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "jidan",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "jidan",
+          "status": "找到 0 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [],
+          "listMutations": 1,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        },
+        "settled": {
+          "field": "鸡蛋",
+          "status": "找到 243 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄鸡蛋汤",
+            "青菜鸡蛋面",
+            "黄瓜炒鸡蛋",
+            "金针菇炒鸡蛋",
+            "白菜炒鸡蛋",
+            "胡萝卜鸡蛋饼",
+            "山药蒸鸡蛋羹",
+            "南瓜鸡蛋软饼",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "西兰花鸡蛋烩饭",
+            "西红柿鸡蛋挂面"
+          ],
+          "listMutations": 2,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "restore-original",
+      "initialQuery": "番茄",
+      "syntheticDraft": "jidan",
+      "targetQuery": "鸡蛋",
+      "trace": {
+        "start": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "jidan",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "ordinary",
+      "initialQuery": "鸡蛋",
+      "syntheticDraft": "tudou",
+      "targetQuery": "土豆",
+      "trace": {
+        "start": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "土豆",
+          "status": "找到 79 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "酸辣土豆丝",
+            "土豆烧鸡丁",
+            "洋葱炒土豆片",
+            "椒盐土豆块",
+            "香葱土豆泥",
+            "南瓜土豆浓汤",
+            "土豆蒸鸡胸肉",
+            "土豆煎虾饼",
+            "洋葱土豆鸡汤",
+            "香煎土豆丝饼",
+            "印度土豆花菜",
+            "拔丝土豆"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "end-and-input",
+      "initialQuery": "鸡蛋",
+      "syntheticDraft": "tudou",
+      "targetQuery": "土豆",
+      "trace": {
+        "start": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "tudou",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "土豆",
+          "status": "找到 79 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "酸辣土豆丝",
+            "土豆烧鸡丁",
+            "洋葱炒土豆片",
+            "椒盐土豆块",
+            "香葱土豆泥",
+            "南瓜土豆浓汤",
+            "土豆蒸鸡胸肉",
+            "土豆煎虾饼",
+            "洋葱土豆鸡汤",
+            "香煎土豆丝饼",
+            "印度土豆花菜",
+            "拔丝土豆"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        },
+        "afterSameValueInput": {
+          "field": "土豆",
+          "status": "找到 79 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "酸辣土豆丝",
+            "土豆烧鸡丁",
+            "洋葱炒土豆片",
+            "椒盐土豆块",
+            "香葱土豆泥",
+            "南瓜土豆浓汤",
+            "土豆蒸鸡胸肉",
+            "土豆煎虾饼",
+            "洋葱土豆鸡汤",
+            "香煎土豆丝饼",
+            "印度土豆花菜",
+            "拔丝土豆"
+          ],
+          "listMutations": 2,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "unrelated-key",
+      "initialQuery": "鸡蛋",
+      "syntheticDraft": "tudou",
+      "targetQuery": "土豆",
+      "trace": {
+        "start": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "tudou",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "tudou",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        },
+        "settled": {
+          "field": "土豆",
+          "status": "找到 79 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "酸辣土豆丝",
+            "土豆烧鸡丁",
+            "洋葱炒土豆片",
+            "椒盐土豆块",
+            "香葱土豆泥",
+            "南瓜土豆浓汤",
+            "土豆蒸鸡胸肉",
+            "土豆煎虾饼",
+            "洋葱土豆鸡汤",
+            "香煎土豆丝饼",
+            "印度土豆花菜",
+            "拔丝土豆"
+          ],
+          "listMutations": 1,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "book-key",
+      "initialQuery": "鸡蛋",
+      "syntheticDraft": "tudou",
+      "targetQuery": "土豆",
+      "trace": {
+        "start": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "tudou",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "tudou",
+          "status": "找到 0 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [],
+          "listMutations": 1,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        },
+        "settled": {
+          "field": "土豆",
+          "status": "找到 79 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "酸辣土豆丝",
+            "土豆烧鸡丁",
+            "洋葱炒土豆片",
+            "椒盐土豆块",
+            "香葱土豆泥",
+            "南瓜土豆浓汤",
+            "土豆蒸鸡胸肉",
+            "土豆煎虾饼",
+            "洋葱土豆鸡汤",
+            "香煎土豆丝饼",
+            "印度土豆花菜",
+            "拔丝土豆"
+          ],
+          "listMutations": 2,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "restore-original",
+      "initialQuery": "鸡蛋",
+      "syntheticDraft": "tudou",
+      "targetQuery": "土豆",
+      "trace": {
+        "start": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "tudou",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "ordinary",
+      "initialQuery": "豆腐",
+      "syntheticDraft": "豆",
+      "targetQuery": "番茄",
+      "trace": {
+        "start": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "番茄",
+          "status": "找到 100 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄炒蛋",
+            "番茄鸡蛋汤",
+            "番茄肉末面",
+            "番茄鱼片汤",
+            "番茄烧豆腐",
+            "番茄青菜汤面",
+            "番茄烩饭",
+            "番茄烩花菜",
+            "番茄炒牛肉",
+            "番茄虾仁",
+            "西红柿鸡蛋挂面",
+            "番茄牛肉蛋花汤"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "end-and-input",
+      "initialQuery": "豆腐",
+      "syntheticDraft": "豆",
+      "targetQuery": "番茄",
+      "trace": {
+        "start": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "豆",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "番茄",
+          "status": "找到 100 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄炒蛋",
+            "番茄鸡蛋汤",
+            "番茄肉末面",
+            "番茄鱼片汤",
+            "番茄烧豆腐",
+            "番茄青菜汤面",
+            "番茄烩饭",
+            "番茄烩花菜",
+            "番茄炒牛肉",
+            "番茄虾仁",
+            "西红柿鸡蛋挂面",
+            "番茄牛肉蛋花汤"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        },
+        "afterSameValueInput": {
+          "field": "番茄",
+          "status": "找到 100 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄炒蛋",
+            "番茄鸡蛋汤",
+            "番茄肉末面",
+            "番茄鱼片汤",
+            "番茄烧豆腐",
+            "番茄青菜汤面",
+            "番茄烩饭",
+            "番茄烩花菜",
+            "番茄炒牛肉",
+            "番茄虾仁",
+            "西红柿鸡蛋挂面",
+            "番茄牛肉蛋花汤"
+          ],
+          "listMutations": 2,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "unrelated-key",
+      "initialQuery": "豆腐",
+      "syntheticDraft": "豆",
+      "targetQuery": "番茄",
+      "trace": {
+        "start": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "豆",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "豆",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        },
+        "settled": {
+          "field": "番茄",
+          "status": "找到 100 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄炒蛋",
+            "番茄鸡蛋汤",
+            "番茄肉末面",
+            "番茄鱼片汤",
+            "番茄烧豆腐",
+            "番茄青菜汤面",
+            "番茄烩饭",
+            "番茄烩花菜",
+            "番茄炒牛肉",
+            "番茄虾仁",
+            "西红柿鸡蛋挂面",
+            "番茄牛肉蛋花汤"
+          ],
+          "listMutations": 1,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "book-key",
+      "initialQuery": "豆腐",
+      "syntheticDraft": "豆",
+      "targetQuery": "番茄",
+      "trace": {
+        "start": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "豆",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "豆",
+          "status": "找到 15 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "酸辣土豆丝",
+            "清炒绿豆芽",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "洋葱炒土豆片",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮"
+          ],
+          "listMutations": 1,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        },
+        "settled": {
+          "field": "番茄",
+          "status": "找到 100 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄炒蛋",
+            "番茄鸡蛋汤",
+            "番茄肉末面",
+            "番茄鱼片汤",
+            "番茄烧豆腐",
+            "番茄青菜汤面",
+            "番茄烩饭",
+            "番茄烩花菜",
+            "番茄炒牛肉",
+            "番茄虾仁",
+            "西红柿鸡蛋挂面",
+            "番茄牛肉蛋花汤"
+          ],
+          "listMutations": 2,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        320,
+        568
+      ],
+      "schedule": "restore-original",
+      "initialQuery": "豆腐",
+      "syntheticDraft": "豆",
+      "targetQuery": "番茄",
+      "trace": {
+        "start": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "豆",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "ordinary",
+      "initialQuery": "番茄",
+      "syntheticDraft": "jidan",
+      "targetQuery": "鸡蛋",
+      "trace": {
+        "start": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "鸡蛋",
+          "status": "找到 243 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄鸡蛋汤",
+            "青菜鸡蛋面",
+            "黄瓜炒鸡蛋",
+            "金针菇炒鸡蛋",
+            "白菜炒鸡蛋",
+            "胡萝卜鸡蛋饼",
+            "山药蒸鸡蛋羹",
+            "南瓜鸡蛋软饼",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "西兰花鸡蛋烩饭",
+            "西红柿鸡蛋挂面"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "end-and-input",
+      "initialQuery": "番茄",
+      "syntheticDraft": "jidan",
+      "targetQuery": "鸡蛋",
+      "trace": {
+        "start": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "jidan",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "鸡蛋",
+          "status": "找到 243 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄鸡蛋汤",
+            "青菜鸡蛋面",
+            "黄瓜炒鸡蛋",
+            "金针菇炒鸡蛋",
+            "白菜炒鸡蛋",
+            "胡萝卜鸡蛋饼",
+            "山药蒸鸡蛋羹",
+            "南瓜鸡蛋软饼",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "西兰花鸡蛋烩饭",
+            "西红柿鸡蛋挂面"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        },
+        "afterSameValueInput": {
+          "field": "鸡蛋",
+          "status": "找到 243 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄鸡蛋汤",
+            "青菜鸡蛋面",
+            "黄瓜炒鸡蛋",
+            "金针菇炒鸡蛋",
+            "白菜炒鸡蛋",
+            "胡萝卜鸡蛋饼",
+            "山药蒸鸡蛋羹",
+            "南瓜鸡蛋软饼",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "西兰花鸡蛋烩饭",
+            "西红柿鸡蛋挂面"
+          ],
+          "listMutations": 2,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "unrelated-key",
+      "initialQuery": "番茄",
+      "syntheticDraft": "jidan",
+      "targetQuery": "鸡蛋",
+      "trace": {
+        "start": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "jidan",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "jidan",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        },
+        "settled": {
+          "field": "鸡蛋",
+          "status": "找到 243 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄鸡蛋汤",
+            "青菜鸡蛋面",
+            "黄瓜炒鸡蛋",
+            "金针菇炒鸡蛋",
+            "白菜炒鸡蛋",
+            "胡萝卜鸡蛋饼",
+            "山药蒸鸡蛋羹",
+            "南瓜鸡蛋软饼",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "西兰花鸡蛋烩饭",
+            "西红柿鸡蛋挂面"
+          ],
+          "listMutations": 1,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "book-key",
+      "initialQuery": "番茄",
+      "syntheticDraft": "jidan",
+      "targetQuery": "鸡蛋",
+      "trace": {
+        "start": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "jidan",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "jidan",
+          "status": "找到 0 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [],
+          "listMutations": 1,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        },
+        "settled": {
+          "field": "鸡蛋",
+          "status": "找到 243 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄鸡蛋汤",
+            "青菜鸡蛋面",
+            "黄瓜炒鸡蛋",
+            "金针菇炒鸡蛋",
+            "白菜炒鸡蛋",
+            "胡萝卜鸡蛋饼",
+            "山药蒸鸡蛋羹",
+            "南瓜鸡蛋软饼",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "西兰花鸡蛋烩饭",
+            "西红柿鸡蛋挂面"
+          ],
+          "listMutations": 2,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "restore-original",
+      "initialQuery": "番茄",
+      "syntheticDraft": "jidan",
+      "targetQuery": "鸡蛋",
+      "trace": {
+        "start": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "jidan",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "番茄",
+          "status": "找到 3 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "番茄炒蛋",
+            "番茄烧豆腐",
+            "番茄烩花菜"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "ordinary",
+      "initialQuery": "鸡蛋",
+      "syntheticDraft": "tudou",
+      "targetQuery": "土豆",
+      "trace": {
+        "start": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "土豆",
+          "status": "找到 79 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "酸辣土豆丝",
+            "土豆烧鸡丁",
+            "洋葱炒土豆片",
+            "椒盐土豆块",
+            "香葱土豆泥",
+            "南瓜土豆浓汤",
+            "土豆蒸鸡胸肉",
+            "土豆煎虾饼",
+            "洋葱土豆鸡汤",
+            "香煎土豆丝饼",
+            "印度土豆花菜",
+            "拔丝土豆"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "end-and-input",
+      "initialQuery": "鸡蛋",
+      "syntheticDraft": "tudou",
+      "targetQuery": "土豆",
+      "trace": {
+        "start": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "tudou",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "土豆",
+          "status": "找到 79 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "酸辣土豆丝",
+            "土豆烧鸡丁",
+            "洋葱炒土豆片",
+            "椒盐土豆块",
+            "香葱土豆泥",
+            "南瓜土豆浓汤",
+            "土豆蒸鸡胸肉",
+            "土豆煎虾饼",
+            "洋葱土豆鸡汤",
+            "香煎土豆丝饼",
+            "印度土豆花菜",
+            "拔丝土豆"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        },
+        "afterSameValueInput": {
+          "field": "土豆",
+          "status": "找到 79 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "酸辣土豆丝",
+            "土豆烧鸡丁",
+            "洋葱炒土豆片",
+            "椒盐土豆块",
+            "香葱土豆泥",
+            "南瓜土豆浓汤",
+            "土豆蒸鸡胸肉",
+            "土豆煎虾饼",
+            "洋葱土豆鸡汤",
+            "香煎土豆丝饼",
+            "印度土豆花菜",
+            "拔丝土豆"
+          ],
+          "listMutations": 2,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "unrelated-key",
+      "initialQuery": "鸡蛋",
+      "syntheticDraft": "tudou",
+      "targetQuery": "土豆",
+      "trace": {
+        "start": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "tudou",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "tudou",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        },
+        "settled": {
+          "field": "土豆",
+          "status": "找到 79 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "酸辣土豆丝",
+            "土豆烧鸡丁",
+            "洋葱炒土豆片",
+            "椒盐土豆块",
+            "香葱土豆泥",
+            "南瓜土豆浓汤",
+            "土豆蒸鸡胸肉",
+            "土豆煎虾饼",
+            "洋葱土豆鸡汤",
+            "香煎土豆丝饼",
+            "印度土豆花菜",
+            "拔丝土豆"
+          ],
+          "listMutations": 1,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "book-key",
+      "initialQuery": "鸡蛋",
+      "syntheticDraft": "tudou",
+      "targetQuery": "土豆",
+      "trace": {
+        "start": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "tudou",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "tudou",
+          "status": "找到 0 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [],
+          "listMutations": 1,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        },
+        "settled": {
+          "field": "土豆",
+          "status": "找到 79 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "酸辣土豆丝",
+            "土豆烧鸡丁",
+            "洋葱炒土豆片",
+            "椒盐土豆块",
+            "香葱土豆泥",
+            "南瓜土豆浓汤",
+            "土豆蒸鸡胸肉",
+            "土豆煎虾饼",
+            "洋葱土豆鸡汤",
+            "香煎土豆丝饼",
+            "印度土豆花菜",
+            "拔丝土豆"
+          ],
+          "listMutations": 2,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "restore-original",
+      "initialQuery": "鸡蛋",
+      "syntheticDraft": "tudou",
+      "targetQuery": "土豆",
+      "trace": {
+        "start": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "tudou",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "鸡蛋",
+          "status": "找到 6 道菜",
+          "scope": "quick",
+          "category": "汤粥",
+          "titles": [
+            "番茄鸡蛋汤",
+            "南瓜鸡蛋汤",
+            "西葫芦鸡蛋汤",
+            "紫菜蛋花汤",
+            "豆腐蛋花羹",
+            "虾皮白菜蛋汤"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "ordinary",
+      "initialQuery": "豆腐",
+      "syntheticDraft": "豆",
+      "targetQuery": "番茄",
+      "trace": {
+        "start": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "番茄",
+          "status": "找到 100 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄炒蛋",
+            "番茄鸡蛋汤",
+            "番茄肉末面",
+            "番茄鱼片汤",
+            "番茄烧豆腐",
+            "番茄青菜汤面",
+            "番茄烩饭",
+            "番茄烩花菜",
+            "番茄炒牛肉",
+            "番茄虾仁",
+            "西红柿鸡蛋挂面",
+            "番茄牛肉蛋花汤"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "end-and-input",
+      "initialQuery": "豆腐",
+      "syntheticDraft": "豆",
+      "targetQuery": "番茄",
+      "trace": {
+        "start": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "豆",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "番茄",
+          "status": "找到 100 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄炒蛋",
+            "番茄鸡蛋汤",
+            "番茄肉末面",
+            "番茄鱼片汤",
+            "番茄烧豆腐",
+            "番茄青菜汤面",
+            "番茄烩饭",
+            "番茄烩花菜",
+            "番茄炒牛肉",
+            "番茄虾仁",
+            "西红柿鸡蛋挂面",
+            "番茄牛肉蛋花汤"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        },
+        "afterSameValueInput": {
+          "field": "番茄",
+          "status": "找到 100 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄炒蛋",
+            "番茄鸡蛋汤",
+            "番茄肉末面",
+            "番茄鱼片汤",
+            "番茄烧豆腐",
+            "番茄青菜汤面",
+            "番茄烩饭",
+            "番茄烩花菜",
+            "番茄炒牛肉",
+            "番茄虾仁",
+            "西红柿鸡蛋挂面",
+            "番茄牛肉蛋花汤"
+          ],
+          "listMutations": 2,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "unrelated-key",
+      "initialQuery": "豆腐",
+      "syntheticDraft": "豆",
+      "targetQuery": "番茄",
+      "trace": {
+        "start": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "豆",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "豆",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        },
+        "settled": {
+          "field": "番茄",
+          "status": "找到 100 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄炒蛋",
+            "番茄鸡蛋汤",
+            "番茄肉末面",
+            "番茄鱼片汤",
+            "番茄烧豆腐",
+            "番茄青菜汤面",
+            "番茄烩饭",
+            "番茄烩花菜",
+            "番茄炒牛肉",
+            "番茄虾仁",
+            "西红柿鸡蛋挂面",
+            "番茄牛肉蛋花汤"
+          ],
+          "listMutations": 1,
+          "storageKeys": [
+            "search-composition-study:control"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "book-key",
+      "initialQuery": "豆腐",
+      "syntheticDraft": "豆",
+      "targetQuery": "番茄",
+      "trace": {
+        "start": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "豆",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "afterPeerWrite": {
+          "field": "豆",
+          "status": "找到 15 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "酸辣土豆丝",
+            "清炒绿豆芽",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "洋葱炒土豆片",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮"
+          ],
+          "listMutations": 1,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        },
+        "settled": {
+          "field": "番茄",
+          "status": "找到 100 道菜",
+          "scope": "all",
+          "category": "",
+          "titles": [
+            "番茄炒蛋",
+            "番茄鸡蛋汤",
+            "番茄肉末面",
+            "番茄鱼片汤",
+            "番茄烧豆腐",
+            "番茄青菜汤面",
+            "番茄烩饭",
+            "番茄烩花菜",
+            "番茄炒牛肉",
+            "番茄虾仁",
+            "西红柿鸡蛋挂面",
+            "番茄牛肉蛋花汤"
+          ],
+          "listMutations": 2,
+          "storageKeys": [
+            "zhedun:v2"
+          ]
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "schedule": "restore-original",
+      "initialQuery": "豆腐",
+      "syntheticDraft": "豆",
+      "targetQuery": "番茄",
+      "trace": {
+        "start": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "composingInput": {
+          "field": "豆",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 0,
+          "storageKeys": []
+        },
+        "settled": {
+          "field": "豆腐",
+          "status": "找到 12 道菜",
+          "scope": "quick",
+          "category": "素菜和蛋豆",
+          "titles": [
+            "家常煎豆腐",
+            "豆皮炒芹菜",
+            "菠菜拌豆腐皮",
+            "番茄烧豆腐",
+            "青椒炒豆皮",
+            "黄瓜拌豆腐皮",
+            "蒜蓉蒸豆腐",
+            "冬瓜豆腐煲",
+            "豆芽拌豆皮",
+            "青椒烧豆腐",
+            "青菜烧豆皮",
+            "金针菇烧豆腐"
+          ],
+          "listMutations": 1,
+          "storageKeys": []
+        }
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    }
+  ]
+}

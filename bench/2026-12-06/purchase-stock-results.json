@@ -1,0 +1,1242 @@
+{
+  "dateBeijing": "2026-12-06",
+  "artifact": {
+    "bytes": 2263560,
+    "sha256": "f428a0c2d2f8de7af2f3ac7435635af5c054d77110c5c6dd49300cdc1b2839d4"
+  },
+  "environment": {
+    "python": "3.11.3",
+    "playwright": "1.62.0",
+    "system": "Windows",
+    "release": "10",
+    "machine": "AMD64",
+    "browser": "158.0.4370.61"
+  },
+  "channel": "msedge",
+  "cases": [
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "unrecorded",
+      "scenario": "fewer",
+      "initialStock": null,
+      "initialList": {
+        "shortfall": 280,
+        "status": "库存待核对",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 280,
+      "promptAtOpen": "番茄 · 还差 280 克",
+      "requestedPurchase": 140,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 140,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 140,
+        "status": "还差 140 克",
+        "finishEnabled": false
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "unrecorded",
+      "scenario": "default",
+      "initialStock": null,
+      "initialList": {
+        "shortfall": 280,
+        "status": "库存待核对",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 280,
+      "promptAtOpen": "番茄 · 还差 280 克",
+      "requestedPurchase": 280,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 280,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "unrecorded",
+      "scenario": "extra",
+      "initialStock": null,
+      "initialList": {
+        "shortfall": 280,
+        "status": "库存待核对",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 280,
+      "promptAtOpen": "番茄 · 还差 280 克",
+      "requestedPurchase": 290,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 290,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "zero",
+      "scenario": "fewer",
+      "initialStock": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 280,
+        "status": "还差 280 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 280,
+      "promptAtOpen": "番茄 · 还差 280 克",
+      "requestedPurchase": 140,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 140,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 140,
+        "status": "还差 140 克",
+        "finishEnabled": false
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "zero",
+      "scenario": "default",
+      "initialStock": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 280,
+        "status": "还差 280 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 280,
+      "promptAtOpen": "番茄 · 还差 280 克",
+      "requestedPurchase": 280,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 280,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "zero",
+      "scenario": "extra",
+      "initialStock": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 280,
+        "status": "还差 280 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 280,
+      "promptAtOpen": "番茄 · 还差 280 克",
+      "requestedPurchase": 290,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 290,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "known-partial",
+      "scenario": "fewer",
+      "initialStock": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 180,
+        "status": "还差 180 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 180,
+      "promptAtOpen": "番茄 · 还差 180 克",
+      "requestedPurchase": 90,
+      "stockBeforeSubmit": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 190,
+        "priority": true,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 90,
+        "status": "还差 90 克",
+        "finishEnabled": false
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "known-partial",
+      "scenario": "default",
+      "initialStock": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 180,
+        "status": "还差 180 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 180,
+      "promptAtOpen": "番茄 · 还差 180 克",
+      "requestedPurchase": 180,
+      "stockBeforeSubmit": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 280,
+        "priority": true,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "known-partial",
+      "scenario": "extra",
+      "initialStock": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 180,
+        "status": "还差 180 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 180,
+      "promptAtOpen": "番茄 · 还差 180 克",
+      "requestedPurchase": 190,
+      "stockBeforeSubmit": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 290,
+        "priority": true,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "estimated-partial",
+      "scenario": "fewer",
+      "initialStock": {
+        "quantity": 150,
+        "priority": true,
+        "estimated": true
+      },
+      "initialList": {
+        "shortfall": 130,
+        "status": "还差约 130 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 130,
+      "promptAtOpen": "番茄 · 还差约 130 克",
+      "requestedPurchase": 65,
+      "stockBeforeSubmit": {
+        "quantity": 150,
+        "priority": true,
+        "estimated": true
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 215,
+        "priority": true,
+        "estimated": true
+      },
+      "shoppingAfterReload": {
+        "shortfall": 65,
+        "status": "还差约 65 克",
+        "finishEnabled": false
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "estimated-partial",
+      "scenario": "default",
+      "initialStock": {
+        "quantity": 150,
+        "priority": true,
+        "estimated": true
+      },
+      "initialList": {
+        "shortfall": 130,
+        "status": "还差约 130 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 130,
+      "promptAtOpen": "番茄 · 还差约 130 克",
+      "requestedPurchase": 130,
+      "stockBeforeSubmit": {
+        "quantity": 150,
+        "priority": true,
+        "estimated": true
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 280,
+        "priority": true,
+        "estimated": true
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "估计够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "estimated-partial",
+      "scenario": "extra",
+      "initialStock": {
+        "quantity": 150,
+        "priority": true,
+        "estimated": true
+      },
+      "initialList": {
+        "shortfall": 130,
+        "status": "还差约 130 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 130,
+      "promptAtOpen": "番茄 · 还差约 130 克",
+      "requestedPurchase": 140,
+      "stockBeforeSubmit": {
+        "quantity": 150,
+        "priority": true,
+        "estimated": true
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 290,
+        "priority": true,
+        "estimated": true
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "估计够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "egg",
+      "unit": "个",
+      "needed": 4,
+      "fixture": "unrecorded",
+      "scenario": "fewer",
+      "initialStock": null,
+      "initialList": {
+        "shortfall": 4,
+        "status": "库存待核对",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 4,
+      "promptAtOpen": "鸡蛋 · 还差 4 个",
+      "requestedPurchase": 2,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 2,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 2,
+        "status": "还差 2 个",
+        "finishEnabled": false
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "egg",
+      "unit": "个",
+      "needed": 4,
+      "fixture": "unrecorded",
+      "scenario": "default",
+      "initialStock": null,
+      "initialList": {
+        "shortfall": 4,
+        "status": "库存待核对",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 4,
+      "promptAtOpen": "鸡蛋 · 还差 4 个",
+      "requestedPurchase": 4,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 4,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "egg",
+      "unit": "个",
+      "needed": 4,
+      "fixture": "unrecorded",
+      "scenario": "extra",
+      "initialStock": null,
+      "initialList": {
+        "shortfall": 4,
+        "status": "库存待核对",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 4,
+      "promptAtOpen": "鸡蛋 · 还差 4 个",
+      "requestedPurchase": 5,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 5,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "egg",
+      "unit": "个",
+      "needed": 4,
+      "fixture": "zero",
+      "scenario": "fewer",
+      "initialStock": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 4,
+        "status": "还差 4 个",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 4,
+      "promptAtOpen": "鸡蛋 · 还差 4 个",
+      "requestedPurchase": 2,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 2,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 2,
+        "status": "还差 2 个",
+        "finishEnabled": false
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "egg",
+      "unit": "个",
+      "needed": 4,
+      "fixture": "zero",
+      "scenario": "default",
+      "initialStock": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 4,
+        "status": "还差 4 个",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 4,
+      "promptAtOpen": "鸡蛋 · 还差 4 个",
+      "requestedPurchase": 4,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 4,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "egg",
+      "unit": "个",
+      "needed": 4,
+      "fixture": "zero",
+      "scenario": "extra",
+      "initialStock": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 4,
+        "status": "还差 4 个",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 4,
+      "promptAtOpen": "鸡蛋 · 还差 4 个",
+      "requestedPurchase": 5,
+      "stockBeforeSubmit": {
+        "quantity": 0,
+        "priority": false,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 5,
+        "priority": false,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "egg",
+      "unit": "个",
+      "needed": 4,
+      "fixture": "known-partial",
+      "scenario": "fewer",
+      "initialStock": {
+        "quantity": 2,
+        "priority": true,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 2,
+        "status": "还差 2 个",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 2,
+      "promptAtOpen": "鸡蛋 · 还差 2 个",
+      "requestedPurchase": 1,
+      "stockBeforeSubmit": {
+        "quantity": 2,
+        "priority": true,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 3,
+        "priority": true,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 1,
+        "status": "还差 1 个",
+        "finishEnabled": false
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "egg",
+      "unit": "个",
+      "needed": 4,
+      "fixture": "known-partial",
+      "scenario": "default",
+      "initialStock": {
+        "quantity": 2,
+        "priority": true,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 2,
+        "status": "还差 2 个",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 2,
+      "promptAtOpen": "鸡蛋 · 还差 2 个",
+      "requestedPurchase": 2,
+      "stockBeforeSubmit": {
+        "quantity": 2,
+        "priority": true,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 4,
+        "priority": true,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "egg",
+      "unit": "个",
+      "needed": 4,
+      "fixture": "known-partial",
+      "scenario": "extra",
+      "initialStock": {
+        "quantity": 2,
+        "priority": true,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 2,
+        "status": "还差 2 个",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 2,
+      "promptAtOpen": "鸡蛋 · 还差 2 个",
+      "requestedPurchase": 3,
+      "stockBeforeSubmit": {
+        "quantity": 2,
+        "priority": true,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 5,
+        "priority": true,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "known-partial",
+      "scenario": "peer-filled-gap",
+      "initialStock": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 180,
+        "status": "还差 180 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 180,
+      "promptAtOpen": "番茄 · 还差 180 克",
+      "requestedPurchase": 180,
+      "stockBeforeSubmit": {
+        "quantity": 280,
+        "priority": true,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 460,
+        "priority": true,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "estimated-partial",
+      "scenario": "peer-filled-gap",
+      "initialStock": {
+        "quantity": 150,
+        "priority": true,
+        "estimated": true
+      },
+      "initialList": {
+        "shortfall": 130,
+        "status": "还差约 130 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 130,
+      "promptAtOpen": "番茄 · 还差约 130 克",
+      "requestedPurchase": 130,
+      "stockBeforeSubmit": {
+        "quantity": 280,
+        "priority": true,
+        "estimated": true
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 410,
+        "priority": true,
+        "estimated": true
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "估计够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "egg",
+      "unit": "个",
+      "needed": 4,
+      "fixture": "known-partial",
+      "scenario": "peer-filled-gap",
+      "initialStock": {
+        "quantity": 2,
+        "priority": true,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 2,
+        "status": "还差 2 个",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 2,
+      "promptAtOpen": "鸡蛋 · 还差 2 个",
+      "requestedPurchase": 2,
+      "stockBeforeSubmit": {
+        "quantity": 4,
+        "priority": true,
+        "estimated": false
+      },
+      "accepted": true,
+      "deniedBy": "",
+      "stockAfterReload": {
+        "quantity": 6,
+        "priority": true,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 0,
+        "status": "家里够用",
+        "finishEnabled": true
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "known-partial",
+      "scenario": "zero-input",
+      "initialStock": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 180,
+        "status": "还差 180 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 180,
+      "promptAtOpen": "番茄 · 还差 180 克",
+      "requestedPurchase": 0,
+      "stockBeforeSubmit": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "accepted": false,
+      "deniedBy": "number-min",
+      "stockAfterReload": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 180,
+        "status": "还差 180 克",
+        "finishEnabled": false
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    },
+    {
+      "viewportCssPx": [
+        390,
+        844
+      ],
+      "recipe": "tomato-eggs",
+      "servings": 2,
+      "food": "tomato",
+      "unit": "克",
+      "needed": 280,
+      "fixture": "known-partial",
+      "scenario": "overflow-sum",
+      "initialStock": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "initialList": {
+        "shortfall": 180,
+        "status": "还差 180 克",
+        "finishEnabled": false
+      },
+      "prefilledAtOpen": 180,
+      "promptAtOpen": "番茄 · 还差 180 克",
+      "requestedPurchase": 100000,
+      "stockBeforeSubmit": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "accepted": false,
+      "deniedBy": "combined-limit",
+      "stockAfterReload": {
+        "quantity": 100,
+        "priority": true,
+        "estimated": false
+      },
+      "shoppingAfterReload": {
+        "shortfall": 180,
+        "status": "还差 180 克",
+        "finishEnabled": false
+      },
+      "health": {
+        "pageErrors": [],
+        "consoleIssues": [],
+        "httpRequests": []
+      }
+    }
+  ]
+}
