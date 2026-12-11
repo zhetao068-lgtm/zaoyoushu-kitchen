@@ -1,0 +1,512 @@
+{
+  "dateBeijing": "2026-12-11",
+  "artifact": {
+    "bytes": 2263560,
+    "sha256": "f428a0c2d2f8de7af2f3ac7435635af5c054d77110c5c6dd49300cdc1b2839d4"
+  },
+  "environment": {
+    "python": "3.11.3",
+    "playwright": "1.62.0",
+    "channel": "msedge",
+    "system": "Windows",
+    "release": "10",
+    "machine": "AMD64",
+    "viewportCssPx": {
+      "width": 390,
+      "height": 844
+    },
+    "offline": true,
+    "locale": "zh-CN",
+    "timezone": "Asia/Shanghai"
+  },
+  "summary": {
+    "same-tab-reload": {
+      "trials": 3,
+      "recovered": 3,
+      "rawKeyPresent": 3
+    },
+    "same-url-new-tab": {
+      "trials": 3,
+      "recovered": 3,
+      "rawKeyPresent": 3
+    },
+    "different-fragment": {
+      "trials": 3,
+      "recovered": 3,
+      "rawKeyPresent": 3
+    },
+    "query-parameter": {
+      "trials": 3,
+      "recovered": 3,
+      "rawKeyPresent": 3
+    },
+    "sibling-name": {
+      "trials": 3,
+      "recovered": 3,
+      "rawKeyPresent": 3
+    },
+    "other-folder": {
+      "trials": 3,
+      "recovered": 3,
+      "rawKeyPresent": 3
+    },
+    "unicode-path": {
+      "trials": 3,
+      "recovered": 3,
+      "rawKeyPresent": 3
+    },
+    "reopen-saved-profile": {
+      "trials": 3,
+      "recovered": 3,
+      "rawKeyPresent": 3
+    },
+    "fresh-profile": {
+      "trials": 3,
+      "recovered": 0,
+      "rawKeyPresent": 0
+    }
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "seed": {
+        "tomatoGrams": 321,
+        "eggs": 7
+      },
+      "observations": [
+        {
+          "scenario": "same-tab-reload",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          },
+          "modelAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          }
+        },
+        {
+          "scenario": "same-url-new-tab",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          },
+          "modelAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          }
+        },
+        {
+          "scenario": "different-fragment",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          },
+          "modelAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          }
+        },
+        {
+          "scenario": "query-parameter",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          },
+          "modelAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          }
+        },
+        {
+          "scenario": "sibling-name",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          },
+          "modelAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          }
+        },
+        {
+          "scenario": "other-folder",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          },
+          "modelAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          }
+        },
+        {
+          "scenario": "unicode-path",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          },
+          "modelAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          }
+        },
+        {
+          "scenario": "reopen-saved-profile",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          },
+          "modelAmounts": {
+            "tomatoGrams": 321,
+            "eggs": 7
+          }
+        },
+        {
+          "scenario": "fresh-profile",
+          "recoveredSeed": false,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": false,
+          "rawAmounts": null,
+          "modelAmounts": {
+            "tomatoGrams": null,
+            "eggs": null
+          }
+        }
+      ],
+      "health": {
+        "httpRequests": [],
+        "pageErrors": [],
+        "consoleIssues": []
+      },
+      "browserProduct": "Edg/158.0.4370.61"
+    },
+    {
+      "trial": 2,
+      "seed": {
+        "tomatoGrams": 654,
+        "eggs": 11
+      },
+      "observations": [
+        {
+          "scenario": "same-tab-reload",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          },
+          "modelAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          }
+        },
+        {
+          "scenario": "same-url-new-tab",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          },
+          "modelAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          }
+        },
+        {
+          "scenario": "different-fragment",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          },
+          "modelAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          }
+        },
+        {
+          "scenario": "query-parameter",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          },
+          "modelAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          }
+        },
+        {
+          "scenario": "sibling-name",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          },
+          "modelAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          }
+        },
+        {
+          "scenario": "other-folder",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          },
+          "modelAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          }
+        },
+        {
+          "scenario": "unicode-path",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          },
+          "modelAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          }
+        },
+        {
+          "scenario": "reopen-saved-profile",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          },
+          "modelAmounts": {
+            "tomatoGrams": 654,
+            "eggs": 11
+          }
+        },
+        {
+          "scenario": "fresh-profile",
+          "recoveredSeed": false,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": false,
+          "rawAmounts": null,
+          "modelAmounts": {
+            "tomatoGrams": null,
+            "eggs": null
+          }
+        }
+      ],
+      "health": {
+        "httpRequests": [],
+        "pageErrors": [],
+        "consoleIssues": []
+      },
+      "browserProduct": "Edg/158.0.4370.61"
+    },
+    {
+      "trial": 3,
+      "seed": {
+        "tomatoGrams": 987,
+        "eggs": 13
+      },
+      "observations": [
+        {
+          "scenario": "same-tab-reload",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          },
+          "modelAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          }
+        },
+        {
+          "scenario": "same-url-new-tab",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          },
+          "modelAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          }
+        },
+        {
+          "scenario": "different-fragment",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          },
+          "modelAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          }
+        },
+        {
+          "scenario": "query-parameter",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          },
+          "modelAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          }
+        },
+        {
+          "scenario": "sibling-name",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          },
+          "modelAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          }
+        },
+        {
+          "scenario": "other-folder",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          },
+          "modelAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          }
+        },
+        {
+          "scenario": "unicode-path",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          },
+          "modelAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          }
+        },
+        {
+          "scenario": "reopen-saved-profile",
+          "recoveredSeed": true,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": true,
+          "rawAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          },
+          "modelAmounts": {
+            "tomatoGrams": 987,
+            "eggs": 13
+          }
+        },
+        {
+          "scenario": "fresh-profile",
+          "recoveredSeed": false,
+          "origin": "file://",
+          "mode": "home",
+          "rawKeyPresent": false,
+          "rawAmounts": null,
+          "modelAmounts": {
+            "tomatoGrams": null,
+            "eggs": null
+          }
+        }
+      ],
+      "health": {
+        "httpRequests": [],
+        "pageErrors": [],
+        "consoleIssues": []
+      },
+      "browserProduct": "Edg/158.0.4370.61"
+    }
+  ]
+}

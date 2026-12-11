@@ -2,6 +2,8 @@
 
 | 日期 | 论文 | 可复现材料 |
 | --- | --- | --- |
+| 2026-12-11 | [离线菜谱文件的路径变化与库存恢复](2026-12-11/offline-file-storage.md)<br>Pantry recovery after changing the path of an offline recipe file | [离线文件实验 / Offline file study](../bench/2026-12-11/offline-file-storage.py) · [结果 / Results](../bench/2026-12-11/offline-file-storage-results.json) |
+| 2026-12-11 | [先选菜后的食材预留与候选菜缺量](2026-12-11/meal-reservations.md)<br>Pantry reservations and candidate shortages after selecting a recipe | [食材预留实验 / Reservation study](../bench/2026-12-11/meal-reservations.mjs) · [结果 / Results](../bench/2026-12-11/meal-reservations-results.json) |
 | 2026-12-06 | [输入法组字期间的菜谱搜索与跨页刷新](2026-12-06/search-composition.md)<br>Recipe-search rendering during text composition and cross-tab updates | [组字与刷新实验 / Composition study](../bench/2026-12-06/search-composition.py) · [结果 / Results](../bench/2026-12-06/search-composition-results.json) |
 | 2026-12-06 | [买回登记中的缺量预填与库存累加](2026-12-06/purchase-stock.md)<br>Shortfall prefills and pantry increments when recording purchases | [买回登记实验 / Purchase study](../bench/2026-12-06/purchase-stock.py) · [结果 / Results](../bench/2026-12-06/purchase-stock-results.json) |
 | 2026-12-05 | [两道菜合并采购时的份量取整差异](2026-12-05/menu-rounding.md)<br>Per-recipe and pooled rounding in two-dish shopping lists | [份量取整实验 / Rounding study](../bench/2026-12-05/menu-rounding.mjs) · [结果 / Results](../bench/2026-12-05/menu-rounding-results.json) |

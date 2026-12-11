@@ -1,0 +1,438 @@
+{
+  "dateBeijing": "2026-12-11",
+  "artifact": {
+    "bytes": 2263560,
+    "sha256": "f428a0c2d2f8de7af2f3ac7435635af5c054d77110c5c6dd49300cdc1b2839d4"
+  },
+  "environment": {
+    "node": "v24.22.3",
+    "platform": "win32",
+    "architecture": "x64",
+    "unicode": "17.0",
+    "icu": "78.3"
+  },
+  "measuredRecipes": 187,
+  "servings": 2,
+  "totals": {
+    "orderedPairs": 34782,
+    "candidateFitsWithoutPlan": 34782,
+    "selectedRecipeStillFits": 34782,
+    "maxQuantityStock": {
+      "bothCanBePlanned": 20420,
+      "withinTwentyPercent": 2,
+      "beyondTwentyPercent": 14360,
+      "adjustedAndCovered": 2,
+      "gapRows": 16838
+    },
+    "summedStock": {
+      "bothCanBePlanned": 34782
+    }
+  },
+  "shortageByIngredient": [
+    {
+      "id": "scallion",
+      "name": "葱",
+      "unit": "克",
+      "rows": 6806
+    },
+    {
+      "id": "garlic",
+      "name": "蒜",
+      "unit": "克",
+      "rows": 2970
+    },
+    {
+      "id": "ginger",
+      "name": "姜",
+      "unit": "克",
+      "rows": 2352
+    },
+    {
+      "id": "egg",
+      "name": "鸡蛋",
+      "unit": "个",
+      "rows": 992
+    },
+    {
+      "id": "carrot",
+      "name": "胡萝卜",
+      "unit": "克",
+      "rows": 420
+    },
+    {
+      "id": "chicken",
+      "name": "鸡胸肉",
+      "unit": "克",
+      "rows": 420
+    },
+    {
+      "id": "noodles",
+      "name": "挂面",
+      "unit": "克",
+      "rows": 240
+    },
+    {
+      "id": "shiitake",
+      "name": "鲜香菇",
+      "unit": "克",
+      "rows": 240
+    },
+    {
+      "id": "shrimp",
+      "name": "虾仁",
+      "unit": "克",
+      "rows": 210
+    },
+    {
+      "id": "firm-tofu",
+      "name": "北豆腐",
+      "unit": "克",
+      "rows": 182
+    },
+    {
+      "id": "napa",
+      "name": "大白菜",
+      "unit": "克",
+      "rows": 182
+    },
+    {
+      "id": "onion",
+      "name": "洋葱",
+      "unit": "克",
+      "rows": 182
+    },
+    {
+      "id": "bokchoy",
+      "name": "小青菜",
+      "unit": "克",
+      "rows": 132
+    },
+    {
+      "id": "ground-pork",
+      "name": "猪肉末",
+      "unit": "克",
+      "rows": 132
+    },
+    {
+      "id": "beef",
+      "name": "牛肉",
+      "unit": "克",
+      "rows": 110
+    },
+    {
+      "id": "cooked-rice",
+      "name": "熟米饭",
+      "unit": "克",
+      "rows": 110
+    },
+    {
+      "id": "fish",
+      "name": "去刺鱼片",
+      "unit": "克",
+      "rows": 110
+    },
+    {
+      "id": "pork",
+      "name": "猪瘦肉",
+      "unit": "克",
+      "rows": 90
+    },
+    {
+      "id": "potato",
+      "name": "土豆",
+      "unit": "克",
+      "rows": 90
+    },
+    {
+      "id": "pumpkin",
+      "name": "南瓜",
+      "unit": "克",
+      "rows": 90
+    },
+    {
+      "id": "soft-tofu",
+      "name": "嫩豆腐",
+      "unit": "克",
+      "rows": 90
+    },
+    {
+      "id": "tomato",
+      "name": "番茄",
+      "unit": "克",
+      "rows": 90
+    },
+    {
+      "id": "pepper",
+      "name": "青椒",
+      "unit": "克",
+      "rows": 72
+    },
+    {
+      "id": "rice",
+      "name": "大米",
+      "unit": "克",
+      "rows": 56
+    },
+    {
+      "id": "tofu-skin",
+      "name": "豆腐皮",
+      "unit": "克",
+      "rows": 56
+    },
+    {
+      "id": "zucchini",
+      "name": "西葫芦",
+      "unit": "克",
+      "rows": 56
+    },
+    {
+      "id": "corn",
+      "name": "玉米粒",
+      "unit": "克",
+      "rows": 42
+    },
+    {
+      "id": "wintermelon",
+      "name": "冬瓜",
+      "unit": "克",
+      "rows": 42
+    },
+    {
+      "id": "broccoli",
+      "name": "西兰花",
+      "unit": "克",
+      "rows": 30
+    },
+    {
+      "id": "cabbage",
+      "name": "包菜",
+      "unit": "克",
+      "rows": 30
+    },
+    {
+      "id": "flour",
+      "name": "面粉",
+      "unit": "克",
+      "rows": 30
+    },
+    {
+      "id": "celery",
+      "name": "芹菜",
+      "unit": "克",
+      "rows": 20
+    },
+    {
+      "id": "cucumber",
+      "name": "黄瓜",
+      "unit": "克",
+      "rows": 20
+    },
+    {
+      "id": "lotus",
+      "name": "藕",
+      "unit": "克",
+      "rows": 20
+    },
+    {
+      "id": "spinach",
+      "name": "菠菜",
+      "unit": "克",
+      "rows": 20
+    },
+    {
+      "id": "vermicelli",
+      "name": "干粉丝",
+      "unit": "克",
+      "rows": 20
+    },
+    {
+      "id": "dried-shrimp",
+      "name": "虾皮",
+      "unit": "克",
+      "rows": 12
+    },
+    {
+      "id": "eggplant",
+      "name": "茄子",
+      "unit": "克",
+      "rows": 12
+    },
+    {
+      "id": "enoki",
+      "name": "金针菇",
+      "unit": "克",
+      "rows": 12
+    },
+    {
+      "id": "millet",
+      "name": "小米",
+      "unit": "克",
+      "rows": 12
+    },
+    {
+      "id": "yam",
+      "name": "山药",
+      "unit": "克",
+      "rows": 12
+    },
+    {
+      "id": "cauliflower",
+      "name": "花菜",
+      "unit": "克",
+      "rows": 6
+    },
+    {
+      "id": "seaweed",
+      "name": "干紫菜",
+      "unit": "克",
+      "rows": 6
+    },
+    {
+      "id": "sprouts",
+      "name": "绿豆芽",
+      "unit": "克",
+      "rows": 6
+    },
+    {
+      "id": "sweetpotato",
+      "name": "红薯",
+      "unit": "克",
+      "rows": 6
+    }
+  ],
+  "examples": {
+    "beyondTwentyPercent": {
+      "chosen": {
+        "id": "tomato-eggs",
+        "name": "番茄炒蛋"
+      },
+      "candidate": {
+        "id": "tomato-egg-soup",
+        "name": "番茄鸡蛋汤"
+      },
+      "gaps": [
+        {
+          "id": "tomato",
+          "needed": 200,
+          "reserved": 280,
+          "available": 0,
+          "shortfall": 200,
+          "name": "番茄",
+          "unit": "克",
+          "stocked": 280
+        },
+        {
+          "id": "egg",
+          "needed": 2,
+          "reserved": 4,
+          "available": 0,
+          "shortfall": 2,
+          "name": "鸡蛋",
+          "unit": "个",
+          "stocked": 4
+        }
+      ]
+    },
+    "tomatoEgg": {
+      "chosen": {
+        "id": "tomato-eggs",
+        "name": "番茄炒蛋"
+      },
+      "candidate": {
+        "id": "tomato-egg-soup",
+        "name": "番茄鸡蛋汤"
+      },
+      "gaps": [
+        {
+          "id": "tomato",
+          "needed": 200,
+          "reserved": 280,
+          "available": 0,
+          "shortfall": 200,
+          "name": "番茄",
+          "unit": "克",
+          "stocked": 280
+        },
+        {
+          "id": "egg",
+          "needed": 2,
+          "reserved": 4,
+          "available": 0,
+          "shortfall": 2,
+          "name": "鸡蛋",
+          "unit": "个",
+          "stocked": 4
+        }
+      ]
+    },
+    "withinTwentyPercent": {
+      "chosen": {
+        "id": "weekday-potato-shrimp-patties",
+        "name": "土豆煎虾饼"
+      },
+      "candidate": {
+        "id": "weekday-shiitake-drop-noodle-soup",
+        "name": "香菇面疙瘩"
+      },
+      "gaps": [
+        {
+          "id": "flour",
+          "needed": 145,
+          "reserved": 28,
+          "available": 117,
+          "shortfall": 28,
+          "name": "面粉",
+          "unit": "克",
+          "stocked": 145
+        }
+      ]
+    }
+  },
+  "adjustableCases": [
+    {
+      "chosen": {
+        "id": "weekday-potato-shrimp-patties",
+        "name": "土豆煎虾饼"
+      },
+      "candidate": {
+        "id": "weekday-shiitake-drop-noodle-soup",
+        "name": "香菇面疙瘩"
+      },
+      "gaps": [
+        {
+          "id": "flour",
+          "needed": 145,
+          "reserved": 28,
+          "available": 117,
+          "shortfall": 28,
+          "name": "面粉",
+          "unit": "克",
+          "stocked": 145
+        }
+      ]
+    },
+    {
+      "chosen": {
+        "id": "weekday-pumpkin-egg-soup",
+        "name": "南瓜鸡蛋汤"
+      },
+      "candidate": {
+        "id": "weekday-ginger-beef-scallion",
+        "name": "姜葱煎牛肉片"
+      },
+      "gaps": [
+        {
+          "id": "scallion",
+          "needed": 34,
+          "reserved": 6,
+          "available": 28,
+          "shortfall": 6,
+          "name": "葱",
+          "unit": "克",
+          "stocked": 34
+        }
+      ]
+    }
+  ],
+  "storageWrites": 0
+}
